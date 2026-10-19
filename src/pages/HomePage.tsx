@@ -20,6 +20,7 @@ export default function HomePage() {
         <TopicCard title="Art History" emoji="🖼️" to="/art-history" />
         <TopicCard title="Astronomy" emoji="🔭" to="/astronomy" />
         <TopicCard title="Biology" emoji="🧬" to="/biology" />
+        <TopicCard title="Birds" emoji="🐦" to="/birds" />
         <TopicCard title="Brazilian Geography" emoji="🇧🇷" to="/brazilian-geography" />
         <TopicCard title="Kings and Queens of Britain" emoji="👑" to="/kings-and-queens-of-britain" />
         <TopicCard title="Chemistry" emoji="⚗️" to="/chemistry" />

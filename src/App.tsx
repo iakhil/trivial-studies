@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 import HomePage from './pages/HomePage'
 import { americanCivilWarTopic } from './data/americanCivilWar'
+import { birdsTopic } from './data/birds'
 import AmericanLiteraturePage from './pages/AmericanLiteraturePage'
 import CountryFlagsPage from './pages/CountryFlagsPage'
 import CountryCapitalsPage from './pages/CountryCapitalsPage'
@@ -73,6 +74,7 @@ function App() {
         <Route path="/art-history" element={<JeopardyTriviaPage topic={artHistoryTopic} />} />
         <Route path="/astronomy" element={<JeopardyTriviaPage topic={astronomyTopic} />} />
         <Route path="/biology" element={<JeopardyTriviaPage topic={biologyTopic} />} />
+        <Route path="/birds" element={<JeopardyTriviaPage topic={birdsTopic} />} />
         <Route path="/brazilian-geography" element={<JeopardyTriviaPage topic={brazilianGeographyTopic} />} />
         <Route path="/kings-and-queens-of-britain" element={<JeopardyTriviaPage topic={britishMonarchsTopic} />} />
         <Route path="/chemistry" element={<JeopardyTriviaPage topic={chemistryTopic} />} />
