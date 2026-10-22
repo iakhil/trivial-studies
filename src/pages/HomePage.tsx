@@ -46,6 +46,7 @@ export default function HomePage() {
         <TopicCard title="Pulitzer Prize Trivia" emoji="🏆" to="/pulitzer-prize-trivia" />
         <TopicCard title="World Rivers by Country" emoji="🌊" to="/rivers" />
         <TopicCard title="Rivers by Major World Cities" emoji="🏙️" to="/rivers-by-major-world-cities" />
+        <TopicCard title="Roman Emperors" emoji="🏛️" to="/roman-emperors" />
         <TopicCard title="Roman Mythology" emoji="🏺" to="/roman-mythology" />
         <TopicCard title="Saturn V and Other Rockets" emoji="🚀" to="/saturn-v-and-other-rockets" />
         <TopicCard title="Science Grab Bag" emoji="🔬" to="/science-grab-bag" />

@@ -21,6 +21,7 @@ import MountainRangesPage from './pages/MountainRangesPage'
 import OperaTriviaPage from './pages/OperaTriviaPage'
 import RiversPage from './pages/RiversPage'
 import { riversByMajorWorldCitiesTopic } from './data/riversByMajorWorldCities'
+import { romanEmperorsTopic } from './data/romanEmperors'
 import { saturnVAndOtherRocketsTopic } from './data/saturnVAndOtherRockets'
 import ShakespeareTriviaPage from './pages/ShakespeareTriviaPage'
 import USHistoryPage from './pages/USHistoryPage'
@@ -102,6 +103,7 @@ function App() {
         <Route path="/pulitzer-prize-trivia" element={<JeopardyTriviaPage topic={pulitzerPrizeTriviaTopic} />} />
         <Route path="/rivers" element={<RiversPage />} />
         <Route path="/rivers-by-major-world-cities" element={<JeopardyTriviaPage topic={riversByMajorWorldCitiesTopic} />} />
+        <Route path="/roman-emperors" element={<JeopardyTriviaPage topic={romanEmperorsTopic} />} />
         <Route path="/roman-mythology" element={<JeopardyTriviaPage topic={romanMythologyTopic} />} />
         <Route path="/saturn-v-and-other-rockets" element={<JeopardyTriviaPage topic={saturnVAndOtherRocketsTopic} />} />
         <Route path="/science-grab-bag" element={<JeopardyTriviaPage topic={scienceGrabBagTopic} />} />
