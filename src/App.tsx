@@ -1,4 +1,5 @@
-import { Routes, Route } from 'react-router-dom'
+import { useEffect } from 'react'
+import { Routes, Route, NavLink, Link, useLocation } from 'react-router-dom'
 import HomePage from './pages/HomePage'
 import { americanCivilWarTopic } from './data/americanCivilWar'
 import { birdsTopic } from './data/birds'
@@ -61,66 +62,90 @@ import {
 import './App.css'
 
 function App() {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [pathname])
+
   return (
     <div className="app">
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/20th-century-literature" element={<TwentiethCenturyLiteraturePage />} />
-        <Route path="/20th-century-novels" element={<JeopardyTriviaPage topic={twentiethCenturyNovelsTopic} />} />
-        <Route path="/2010s-tv-shows" element={<JeopardyTriviaPage topic={twentyTensTvShowsTopic} />} />
-        <Route path="/american-civil-war" element={<JeopardyTriviaPage topic={americanCivilWarTopic} />} />
-        <Route path="/american-literature" element={<AmericanLiteraturePage />} />
-        <Route path="/ancient-history" element={<JeopardyTriviaPage topic={ancientHistoryTopic} />} />
-        <Route path="/animals-of-north-america" element={<JeopardyTriviaPage topic={animalsOfNorthAmericaTopic} />} />
-        <Route path="/art-history" element={<JeopardyTriviaPage topic={artHistoryTopic} />} />
-        <Route path="/astronomy" element={<JeopardyTriviaPage topic={astronomyTopic} />} />
-        <Route path="/biology" element={<JeopardyTriviaPage topic={biologyTopic} />} />
-        <Route path="/birds" element={<JeopardyTriviaPage topic={birdsTopic} />} />
-        <Route path="/brazilian-geography" element={<JeopardyTriviaPage topic={brazilianGeographyTopic} />} />
-        <Route path="/kings-and-queens-of-britain" element={<JeopardyTriviaPage topic={britishMonarchsTopic} />} />
-        <Route path="/chemistry" element={<JeopardyTriviaPage topic={chemistryTopic} />} />
-        <Route path="/computer-history" element={<JeopardyTriviaPage topic={computerHistoryTopic} />} />
-        <Route path="/country-flags" element={<CountryFlagsPage />} />
-        <Route path="/country-capitals" element={<CountryCapitalsPage />} />
-        <Route path="/country-populations" element={<CountryPopulationsPage />} />
-        <Route path="/dinosaurs" element={<DinosaursPage />} />
-        <Route path="/disney-characters" element={<JeopardyTriviaPage topic={disneyCharactersTopic} />} />
-        <Route path="/english-literature" element={<EnglishLiteraturePage />} />
-        <Route path="/european-history" element={<JeopardyTriviaPage topic={europeanHistoryTopic} />} />
-        <Route path="/fifa-world-cup" element={<JeopardyTriviaPage topic={fifaWorldCupTopic} />} />
-        <Route path="/film-and-television" element={<JeopardyTriviaPage topic={filmAndTelevisionTopic} />} />
-        <Route path="/geologic-time" element={<GeologicTimePage />} />
-        <Route path="/greek-mythology" element={<JeopardyTriviaPage topic={greekMythologyTopic} />} />
-        <Route path="/lakes-of-the-world" element={<JeopardyTriviaPage topic={lakesOfTheWorldTopic} />} />
-        <Route path="/mountain-peaks" element={<JeopardyTriviaPage topic={mountainPeaksTopic} />} />
-        <Route path="/mountain-ranges" element={<MountainRangesPage />} />
-        <Route path="/geography" element={<GeographyPage />} />
-        <Route path="/jeopardy-prep" element={<JeopardyPrepPage />} />
-        <Route path="/moons-of-planets" element={<JeopardyTriviaPage topic={moonsOfPlanetsTopic} />} />
-        <Route path="/mythology" element={<JeopardyTriviaPage topic={mythologyTopic} />} />
-        <Route path="/opera-trivia" element={<OperaTriviaPage />} />
-        <Route path="/polish-history" element={<JeopardyTriviaPage topic={polishHistoryTopic} />} />
-        <Route path="/pulitzer-prize-trivia" element={<JeopardyTriviaPage topic={pulitzerPrizeTriviaTopic} />} />
-        <Route path="/rivers" element={<RiversPage />} />
-        <Route path="/rivers-by-major-world-cities" element={<JeopardyTriviaPage topic={riversByMajorWorldCitiesTopic} />} />
-        <Route path="/roman-emperors" element={<JeopardyTriviaPage topic={romanEmperorsTopic} />} />
-        <Route path="/roman-mythology" element={<JeopardyTriviaPage topic={romanMythologyTopic} />} />
-        <Route path="/saturn-v-and-other-rockets" element={<JeopardyTriviaPage topic={saturnVAndOtherRocketsTopic} />} />
-        <Route path="/science-grab-bag" element={<JeopardyTriviaPage topic={scienceGrabBagTopic} />} />
-        <Route path="/shakespeare-trivia" element={<ShakespeareTriviaPage />} />
-        <Route path="/sports-trivia" element={<JeopardyTriviaPage topic={sportsTriviaTopic} />} />
-        <Route path="/us-history" element={<USHistoryPage />} />
-        <Route path="/us-national-parks" element={<JeopardyTriviaPage topic={usNationalParksTopic} />} />
-        <Route path="/us-presidents" element={<USPresidentsPage />} />
-        <Route path="/us-states-game" element={<USStatesGamePage />} />
-        <Route path="/victor-hugo-books" element={<JeopardyTriviaPage topic={victorHugoBooksTopic} />} />
-        <Route path="/volcanoes" element={<JeopardyTriviaPage topic={volcanoesTopic} />} />
-        <Route path="/word-origins" element={<JeopardyTriviaPage topic={wordOriginsTopic} />} />
-        <Route path="/world-wars" element={<JeopardyTriviaPage topic={worldWarsTopic} />} />
-        <Route path="/world-bridges" element={<JeopardyTriviaPage topic={worldBridgesTopic} />} />
-        <Route path="/world-history" element={<JeopardyTriviaPage topic={worldHistoryTopic} />} />
-        <Route path="/world-islands" element={<JeopardyTriviaPage topic={worldIslandsTopic} />} />
-      </Routes>
+      <a className="skip-link" href="#main-content">Skip to content</a>
+      <header className="site-header">
+        <Link to="/" className="site-brand">
+          <span className="brand-symbol" aria-hidden="true">✳</span>
+          trivial studies<span className="brand-period">.</span>
+        </Link>
+        <nav aria-label="Main navigation">
+          <NavLink to="/" end>Topics</NavLink>
+          <NavLink to="/jeopardy-prep">Jeopardy Prep <span aria-hidden="true">↗</span></NavLink>
+        </nav>
+      </header>
+      <main id="main-content" tabIndex={-1}>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/20th-century-literature" element={<TwentiethCenturyLiteraturePage />} />
+          <Route path="/20th-century-novels" element={<JeopardyTriviaPage topic={twentiethCenturyNovelsTopic} />} />
+          <Route path="/2010s-tv-shows" element={<JeopardyTriviaPage topic={twentyTensTvShowsTopic} />} />
+          <Route path="/american-civil-war" element={<JeopardyTriviaPage topic={americanCivilWarTopic} />} />
+          <Route path="/american-literature" element={<AmericanLiteraturePage />} />
+          <Route path="/ancient-history" element={<JeopardyTriviaPage topic={ancientHistoryTopic} />} />
+          <Route path="/animals-of-north-america" element={<JeopardyTriviaPage topic={animalsOfNorthAmericaTopic} />} />
+          <Route path="/art-history" element={<JeopardyTriviaPage topic={artHistoryTopic} />} />
+          <Route path="/astronomy" element={<JeopardyTriviaPage topic={astronomyTopic} />} />
+          <Route path="/biology" element={<JeopardyTriviaPage topic={biologyTopic} />} />
+          <Route path="/birds" element={<JeopardyTriviaPage topic={birdsTopic} />} />
+          <Route path="/brazilian-geography" element={<JeopardyTriviaPage topic={brazilianGeographyTopic} />} />
+          <Route path="/kings-and-queens-of-britain" element={<JeopardyTriviaPage topic={britishMonarchsTopic} />} />
+          <Route path="/chemistry" element={<JeopardyTriviaPage topic={chemistryTopic} />} />
+          <Route path="/computer-history" element={<JeopardyTriviaPage topic={computerHistoryTopic} />} />
+          <Route path="/country-flags" element={<CountryFlagsPage />} />
+          <Route path="/country-capitals" element={<CountryCapitalsPage />} />
+          <Route path="/country-populations" element={<CountryPopulationsPage />} />
+          <Route path="/dinosaurs" element={<DinosaursPage />} />
+          <Route path="/disney-characters" element={<JeopardyTriviaPage topic={disneyCharactersTopic} />} />
+          <Route path="/english-literature" element={<EnglishLiteraturePage />} />
+          <Route path="/european-history" element={<JeopardyTriviaPage topic={europeanHistoryTopic} />} />
+          <Route path="/fifa-world-cup" element={<JeopardyTriviaPage topic={fifaWorldCupTopic} />} />
+          <Route path="/film-and-television" element={<JeopardyTriviaPage topic={filmAndTelevisionTopic} />} />
+          <Route path="/geologic-time" element={<GeologicTimePage />} />
+          <Route path="/greek-mythology" element={<JeopardyTriviaPage topic={greekMythologyTopic} />} />
+          <Route path="/lakes-of-the-world" element={<JeopardyTriviaPage topic={lakesOfTheWorldTopic} />} />
+          <Route path="/mountain-peaks" element={<JeopardyTriviaPage topic={mountainPeaksTopic} />} />
+          <Route path="/mountain-ranges" element={<MountainRangesPage />} />
+          <Route path="/geography" element={<GeographyPage />} />
+          <Route path="/jeopardy-prep" element={<JeopardyPrepPage />} />
+          <Route path="/moons-of-planets" element={<JeopardyTriviaPage topic={moonsOfPlanetsTopic} />} />
+          <Route path="/mythology" element={<JeopardyTriviaPage topic={mythologyTopic} />} />
+          <Route path="/opera-trivia" element={<OperaTriviaPage />} />
+          <Route path="/polish-history" element={<JeopardyTriviaPage topic={polishHistoryTopic} />} />
+          <Route path="/pulitzer-prize-trivia" element={<JeopardyTriviaPage topic={pulitzerPrizeTriviaTopic} />} />
+          <Route path="/rivers" element={<RiversPage />} />
+          <Route path="/rivers-by-major-world-cities" element={<JeopardyTriviaPage topic={riversByMajorWorldCitiesTopic} />} />
+          <Route path="/roman-emperors" element={<JeopardyTriviaPage topic={romanEmperorsTopic} />} />
+          <Route path="/roman-mythology" element={<JeopardyTriviaPage topic={romanMythologyTopic} />} />
+          <Route path="/saturn-v-and-other-rockets" element={<JeopardyTriviaPage topic={saturnVAndOtherRocketsTopic} />} />
+          <Route path="/science-grab-bag" element={<JeopardyTriviaPage topic={scienceGrabBagTopic} />} />
+          <Route path="/shakespeare-trivia" element={<ShakespeareTriviaPage />} />
+          <Route path="/sports-trivia" element={<JeopardyTriviaPage topic={sportsTriviaTopic} />} />
+          <Route path="/us-history" element={<USHistoryPage />} />
+          <Route path="/us-national-parks" element={<JeopardyTriviaPage topic={usNationalParksTopic} />} />
+          <Route path="/us-presidents" element={<USPresidentsPage />} />
+          <Route path="/us-states-game" element={<USStatesGamePage />} />
+          <Route path="/victor-hugo-books" element={<JeopardyTriviaPage topic={victorHugoBooksTopic} />} />
+          <Route path="/volcanoes" element={<JeopardyTriviaPage topic={volcanoesTopic} />} />
+          <Route path="/word-origins" element={<JeopardyTriviaPage topic={wordOriginsTopic} />} />
+          <Route path="/world-wars" element={<JeopardyTriviaPage topic={worldWarsTopic} />} />
+          <Route path="/world-bridges" element={<JeopardyTriviaPage topic={worldBridgesTopic} />} />
+          <Route path="/world-history" element={<JeopardyTriviaPage topic={worldHistoryTopic} />} />
+          <Route path="/world-islands" element={<JeopardyTriviaPage topic={worldIslandsTopic} />} />
+        </Routes>
+      </main>
+      <footer className="site-footer">
+        <Link to="/">trivial studies.</Link>
+        <span>A little learning looks good on you.</span>
+        <a href="#main-content">Back to top ↑</a>
+      </footer>
     </div>
   )
 }

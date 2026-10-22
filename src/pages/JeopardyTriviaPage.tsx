@@ -37,6 +37,7 @@ export default function JeopardyTriviaPage({ topic }: JeopardyTriviaPageProps) {
           <button
             key={group.name}
             className={`continent-tab${index === activeTab ? " active" : ""}`}
+            aria-pressed={index === activeTab}
             onClick={() => selectTab(index)}
           >
             {group.name}
@@ -47,12 +48,14 @@ export default function JeopardyTriviaPage({ topic }: JeopardyTriviaPageProps) {
       <div className="mode-toggle">
         <button
           className={`mode-button${mode === "study" ? " active" : ""}`}
+          aria-pressed={mode === "study"}
           onClick={() => setMode("study")}
         >
           Study Mode
         </button>
         <button
           className={`mode-button${mode === "challenge" ? " active" : ""}`}
+          aria-pressed={mode === "challenge"}
           onClick={() => setMode("challenge")}
         >
           Challenge Mode
