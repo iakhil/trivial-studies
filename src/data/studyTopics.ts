@@ -160,6 +160,12 @@ export const studyTopics: StudyTopic[] = [
     category: "Culture & Play",
   },
   {
+    title: "Fruits and Vegetables",
+    emoji: "🥕",
+    to: "/fruits-and-vegetables",
+    category: "Science & Nature",
+  },
+  {
     title: "Geologic Time",
     emoji: "🪨",
     to: "/geologic-time",

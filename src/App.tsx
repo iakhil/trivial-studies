@@ -11,6 +11,7 @@ import { computerHistoryTopic } from './data/computerHistory'
 import { disneyCharactersTopic } from './data/disneyCharacters'
 import DinosaursPage from './pages/DinosaursPage'
 import EnglishLiteraturePage from './pages/EnglishLiteraturePage'
+import { fruitsAndVegetablesTopic } from './data/fruitsAndVegetables'
 import GeologicTimePage from './pages/GeologicTimePage'
 import GeographyPage from './pages/GeographyPage'
 import { greekMythologyTopic } from './data/greekMythology'
@@ -108,6 +109,7 @@ function App() {
           <Route path="/european-history" element={<JeopardyTriviaPage topic={europeanHistoryTopic} />} />
           <Route path="/fifa-world-cup" element={<JeopardyTriviaPage topic={fifaWorldCupTopic} />} />
           <Route path="/film-and-television" element={<JeopardyTriviaPage topic={filmAndTelevisionTopic} />} />
+          <Route path="/fruits-and-vegetables" element={<JeopardyTriviaPage topic={fruitsAndVegetablesTopic} />} />
           <Route path="/geologic-time" element={<GeologicTimePage />} />
           <Route path="/greek-mythology" element={<JeopardyTriviaPage topic={greekMythologyTopic} />} />
           <Route path="/lakes-of-the-world" element={<JeopardyTriviaPage topic={lakesOfTheWorldTopic} />} />
