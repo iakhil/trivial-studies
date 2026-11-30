@@ -1,6 +1,14 @@
 import { useEffect } from 'react'
 import { Routes, Route, NavLink, Link, useLocation } from 'react-router-dom'
 import HomePage from './pages/HomePage'
+import { africanHistoryTopic } from './data/africanHistory'
+import { architectureTopic } from './data/architecture'
+import { foodAndCuisineTopic } from './data/foodAndCuisine'
+import { humanAnatomyTopic } from './data/humanAnatomy'
+import { inventionsAndInventorsTopic } from './data/inventionsAndInventors'
+import { mathematicsTopic } from './data/mathematics'
+import { musicTopic } from './data/music'
+import { worldReligionsTopic } from './data/worldReligions'
 import { americanCivilWarTopic } from './data/americanCivilWar'
 import { birdsTopic } from './data/birds'
 import AmericanLiteraturePage from './pages/AmericanLiteraturePage'
@@ -90,10 +98,12 @@ function App() {
           <Route path="/20th-century-novels" element={<JeopardyTriviaPage topic={twentiethCenturyNovelsTopic} />} />
           <Route path="/2010s-tv-shows" element={<JeopardyTriviaPage topic={twentyTensTvShowsTopic} />} />
           <Route path="/american-civil-war" element={<JeopardyTriviaPage topic={americanCivilWarTopic} />} />
+          <Route path="/african-history" element={<JeopardyTriviaPage topic={africanHistoryTopic} />} />
           <Route path="/american-literature" element={<AmericanLiteraturePage />} />
           <Route path="/ancient-history" element={<JeopardyTriviaPage topic={ancientHistoryTopic} />} />
           <Route path="/animals-of-north-america" element={<JeopardyTriviaPage topic={animalsOfNorthAmericaTopic} />} />
           <Route path="/art-history" element={<JeopardyTriviaPage topic={artHistoryTopic} />} />
+          <Route path="/architecture" element={<JeopardyTriviaPage topic={architectureTopic} />} />
           <Route path="/astronomy" element={<JeopardyTriviaPage topic={astronomyTopic} />} />
           <Route path="/biology" element={<JeopardyTriviaPage topic={biologyTopic} />} />
           <Route path="/birds" element={<JeopardyTriviaPage topic={birdsTopic} />} />
@@ -111,16 +121,21 @@ function App() {
           <Route path="/fifa-world-cup" element={<JeopardyTriviaPage topic={fifaWorldCupTopic} />} />
           <Route path="/film-and-television" element={<JeopardyTriviaPage topic={filmAndTelevisionTopic} />} />
           <Route path="/fruits-and-vegetables" element={<JeopardyTriviaPage topic={fruitsAndVegetablesTopic} />} />
+          <Route path="/food-and-cuisine" element={<JeopardyTriviaPage topic={foodAndCuisineTopic} />} />
           <Route path="/geologic-time" element={<GeologicTimePage />} />
           <Route path="/gpus" element={<JeopardyTriviaPage topic={gpusTopic} />} />
           <Route path="/greek-mythology" element={<JeopardyTriviaPage topic={greekMythologyTopic} />} />
+          <Route path="/human-anatomy" element={<JeopardyTriviaPage topic={humanAnatomyTopic} />} />
+          <Route path="/inventions-and-inventors" element={<JeopardyTriviaPage topic={inventionsAndInventorsTopic} />} />
           <Route path="/lakes-of-the-world" element={<JeopardyTriviaPage topic={lakesOfTheWorldTopic} />} />
           <Route path="/mountain-peaks" element={<JeopardyTriviaPage topic={mountainPeaksTopic} />} />
+          <Route path="/mathematics" element={<JeopardyTriviaPage topic={mathematicsTopic} />} />
           <Route path="/mountain-ranges" element={<MountainRangesPage />} />
           <Route path="/geography" element={<GeographyPage />} />
           <Route path="/jeopardy-prep" element={<JeopardyPrepPage />} />
           <Route path="/moons-of-planets" element={<JeopardyTriviaPage topic={moonsOfPlanetsTopic} />} />
           <Route path="/mythology" element={<JeopardyTriviaPage topic={mythologyTopic} />} />
+          <Route path="/music" element={<JeopardyTriviaPage topic={musicTopic} />} />
           <Route path="/opera-trivia" element={<OperaTriviaPage />} />
           <Route path="/polish-history" element={<JeopardyTriviaPage topic={polishHistoryTopic} />} />
           <Route path="/pulitzer-prize-trivia" element={<JeopardyTriviaPage topic={pulitzerPrizeTriviaTopic} />} />
@@ -143,6 +158,7 @@ function App() {
           <Route path="/world-bridges" element={<JeopardyTriviaPage topic={worldBridgesTopic} />} />
           <Route path="/world-history" element={<JeopardyTriviaPage topic={worldHistoryTopic} />} />
           <Route path="/world-islands" element={<JeopardyTriviaPage topic={worldIslandsTopic} />} />
+          <Route path="/world-religions" element={<JeopardyTriviaPage topic={worldReligionsTopic} />} />
         </Routes>
       </main>
       <footer className="site-footer">

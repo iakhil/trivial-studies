@@ -45,6 +45,12 @@ export const studyTopics: StudyTopic[] = [
     category: "Arts & Literature",
   },
   {
+    title: "African History",
+    emoji: "🌍",
+    to: "/african-history",
+    category: "History",
+  },
+  {
     title: "American Civil War",
     emoji: "⚔️",
     to: "/american-civil-war",
@@ -67,6 +73,12 @@ export const studyTopics: StudyTopic[] = [
     emoji: "🦬",
     to: "/animals-of-north-america",
     category: "Science & Nature",
+  },
+  {
+    title: "Architecture",
+    emoji: "🏛️",
+    to: "/architecture",
+    category: "Arts & Literature",
   },
   {
     title: "Art History",
@@ -160,6 +172,12 @@ export const studyTopics: StudyTopic[] = [
     category: "Culture & Play",
   },
   {
+    title: "Food & Cuisine",
+    emoji: "🍽️",
+    to: "/food-and-cuisine",
+    category: "Culture & Play",
+  },
+  {
     title: "Fruits and Vegetables",
     emoji: "🥕",
     to: "/fruits-and-vegetables",
@@ -169,6 +187,12 @@ export const studyTopics: StudyTopic[] = [
     title: "Geologic Time",
     emoji: "🪨",
     to: "/geologic-time",
+    category: "Science & Nature",
+  },
+  {
+    title: "Mathematics",
+    emoji: "➗",
+    to: "/mathematics",
     category: "Science & Nature",
   },
   {
@@ -197,6 +221,18 @@ export const studyTopics: StudyTopic[] = [
     category: "Culture & Play",
   },
   {
+    title: "Human Anatomy",
+    emoji: "🦴",
+    to: "/human-anatomy",
+    category: "Science & Nature",
+  },
+  {
+    title: "Inventions & Inventors",
+    emoji: "💡",
+    to: "/inventions-and-inventors",
+    category: "Science & Nature",
+  },
+  {
     title: "Lakes of the World",
     emoji: "💧",
     to: "/lakes-of-the-world",
@@ -207,6 +243,12 @@ export const studyTopics: StudyTopic[] = [
     emoji: "🌙",
     to: "/moons-of-planets",
     category: "Science & Nature",
+  },
+  {
+    title: "Music",
+    emoji: "🎵",
+    to: "/music",
+    category: "Arts & Literature",
   },
   {
     title: "Mythology",
@@ -311,6 +353,12 @@ export const studyTopics: StudyTopic[] = [
     emoji: "🔤",
     to: "/word-origins",
     category: "Arts & Literature",
+  },
+  {
+    title: "World Religions",
+    emoji: "🕊️",
+    to: "/world-religions",
+    category: "Culture & Play",
   },
   {
     title: "World Bridges",
