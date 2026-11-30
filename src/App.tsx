@@ -14,6 +14,7 @@ import EnglishLiteraturePage from './pages/EnglishLiteraturePage'
 import { fruitsAndVegetablesTopic } from './data/fruitsAndVegetables'
 import GeologicTimePage from './pages/GeologicTimePage'
 import GeographyPage from './pages/GeographyPage'
+import { gpusTopic } from './data/gpus'
 import { greekMythologyTopic } from './data/greekMythology'
 import { lakesOfTheWorldTopic } from './data/lakesOfTheWorld'
 import JeopardyPrepPage from './pages/JeopardyPrepPage'
@@ -111,6 +112,7 @@ function App() {
           <Route path="/film-and-television" element={<JeopardyTriviaPage topic={filmAndTelevisionTopic} />} />
           <Route path="/fruits-and-vegetables" element={<JeopardyTriviaPage topic={fruitsAndVegetablesTopic} />} />
           <Route path="/geologic-time" element={<GeologicTimePage />} />
+          <Route path="/gpus" element={<JeopardyTriviaPage topic={gpusTopic} />} />
           <Route path="/greek-mythology" element={<JeopardyTriviaPage topic={greekMythologyTopic} />} />
           <Route path="/lakes-of-the-world" element={<JeopardyTriviaPage topic={lakesOfTheWorldTopic} />} />
           <Route path="/mountain-peaks" element={<JeopardyTriviaPage topic={mountainPeaksTopic} />} />

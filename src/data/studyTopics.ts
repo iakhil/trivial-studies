@@ -185,6 +185,12 @@ export const studyTopics: StudyTopic[] = [
   },
   { title: "Geography", emoji: "🧭", to: "/geography", category: "Geography" },
   {
+    title: "GPUs",
+    emoji: "🖥️",
+    to: "/gpus",
+    category: "Science & Nature",
+  },
+  {
     title: "Greek Mythology",
     emoji: "⚡",
     to: "/greek-mythology",
