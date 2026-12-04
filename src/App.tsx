@@ -16,6 +16,7 @@ import CountryFlagsPage from './pages/CountryFlagsPage'
 import CountryCapitalsPage from './pages/CountryCapitalsPage'
 import CountryPopulationsPage from './pages/CountryPopulationsPage'
 import { computerHistoryTopic } from './data/computerHistory'
+import { classicalMusicTopic } from './data/classicalMusic'
 import { disneyCharactersTopic } from './data/disneyCharacters'
 import DinosaursPage from './pages/DinosaursPage'
 import EnglishLiteraturePage from './pages/EnglishLiteraturePage'
@@ -111,6 +112,7 @@ function App() {
           <Route path="/brazilian-geography" element={<JeopardyTriviaPage topic={brazilianGeographyTopic} />} />
           <Route path="/kings-and-queens-of-britain" element={<JeopardyTriviaPage topic={britishMonarchsTopic} />} />
           <Route path="/chemistry" element={<JeopardyTriviaPage topic={chemistryTopic} />} />
+          <Route path="/classical-music" element={<JeopardyTriviaPage topic={classicalMusicTopic} />} />
           <Route path="/computer-history" element={<JeopardyTriviaPage topic={computerHistoryTopic} />} />
           <Route path="/country-flags" element={<CountryFlagsPage />} />
           <Route path="/country-capitals" element={<CountryCapitalsPage />} />

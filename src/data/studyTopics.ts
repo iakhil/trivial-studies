@@ -118,6 +118,12 @@ export const studyTopics: StudyTopic[] = [
     category: "Science & Nature",
   },
   {
+    title: "Classical Music",
+    emoji: "🎻",
+    to: "/classical-music",
+    category: "Arts & Literature",
+  },
+  {
     title: "Computer History",
     emoji: "💻",
     to: "/computer-history",
