@@ -178,6 +178,12 @@ export const studyTopics: StudyTopic[] = [
     category: "Culture & Play",
   },
   {
+    title: "French Literature",
+    emoji: "📜",
+    to: "/french-literature",
+    category: "Arts & Literature",
+  },
+  {
     title: "Fruits and Vegetables",
     emoji: "🥕",
     to: "/fruits-and-vegetables",
