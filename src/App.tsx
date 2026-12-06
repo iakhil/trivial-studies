@@ -21,6 +21,7 @@ import { disneyCharactersTopic } from './data/disneyCharacters'
 import DinosaursPage from './pages/DinosaursPage'
 import EnglishLiteraturePage from './pages/EnglishLiteraturePage'
 import { frenchLiteratureTopic } from './data/frenchLiterature'
+import { frenchRevolutionTopic } from './data/frenchRevolution'
 import { fruitsAndVegetablesTopic } from './data/fruitsAndVegetables'
 import GeologicTimePage from './pages/GeologicTimePage'
 import GeographyPage from './pages/GeographyPage'
@@ -125,6 +126,7 @@ function App() {
           <Route path="/film-and-television" element={<JeopardyTriviaPage topic={filmAndTelevisionTopic} />} />
           <Route path="/fruits-and-vegetables" element={<JeopardyTriviaPage topic={fruitsAndVegetablesTopic} />} />
           <Route path="/french-literature" element={<JeopardyTriviaPage topic={frenchLiteratureTopic} />} />
+          <Route path="/french-revolution" element={<JeopardyTriviaPage topic={frenchRevolutionTopic} />} />
           <Route path="/food-and-cuisine" element={<JeopardyTriviaPage topic={foodAndCuisineTopic} />} />
           <Route path="/geologic-time" element={<GeologicTimePage />} />
           <Route path="/gpus" element={<JeopardyTriviaPage topic={gpusTopic} />} />

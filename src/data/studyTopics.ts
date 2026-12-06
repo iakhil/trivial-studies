@@ -190,6 +190,12 @@ export const studyTopics: StudyTopic[] = [
     category: "Arts & Literature",
   },
   {
+    title: "French Revolution",
+    emoji: "🇫🇷",
+    to: "/french-revolution",
+    category: "History",
+  },
+  {
     title: "Fruits and Vegetables",
     emoji: "🥕",
     to: "/fruits-and-vegetables",
