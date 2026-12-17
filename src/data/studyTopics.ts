@@ -257,6 +257,12 @@ export const studyTopics: StudyTopic[] = [
     category: "Science & Nature",
   },
   {
+    title: "Japanese History",
+    emoji: "🏯",
+    to: "/japanese-history",
+    category: "History",
+  },
+  {
     title: "Lakes of the World",
     emoji: "💧",
     to: "/lakes-of-the-world",
@@ -279,6 +285,12 @@ export const studyTopics: StudyTopic[] = [
     emoji: "⚡",
     to: "/mythology",
     category: "Culture & Play",
+  },
+  {
+    title: "Oceans & Marine Life",
+    emoji: "🐙",
+    to: "/oceans-and-marine-life",
+    category: "Science & Nature",
   },
   {
     title: "Opera Trivia",
@@ -346,6 +358,12 @@ export const studyTopics: StudyTopic[] = [
     to: "/sports-trivia",
     category: "Culture & Play",
   },
+  {
+    title: "Trees & Plants",
+    emoji: "🌳",
+    to: "/trees-and-plants",
+    category: "Science & Nature",
+  },
   { title: "US History", emoji: "📜", to: "/us-history", category: "History" },
   {
     title: "US National Parks",
@@ -372,6 +390,12 @@ export const studyTopics: StudyTopic[] = [
     category: "Arts & Literature",
   },
   { title: "Volcanoes", emoji: "🌋", to: "/volcanoes", category: "Geography" },
+  {
+    title: "Weather & Climate",
+    emoji: "🌦️",
+    to: "/weather-and-climate",
+    category: "Science & Nature",
+  },
   {
     title: "Word Origins & Language",
     emoji: "🔤",

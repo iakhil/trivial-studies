@@ -6,8 +6,10 @@ import { architectureTopic } from './data/architecture'
 import { foodAndCuisineTopic } from './data/foodAndCuisine'
 import { humanAnatomyTopic } from './data/humanAnatomy'
 import { inventionsAndInventorsTopic } from './data/inventionsAndInventors'
+import { japaneseHistoryTopic } from './data/japaneseHistory'
 import { mathematicsTopic } from './data/mathematics'
 import { musicTopic } from './data/music'
+import { oceansAndMarineLifeTopic } from './data/oceansAndMarineLife'
 import { worldReligionsTopic } from './data/worldReligions'
 import { americanCivilWarTopic } from './data/americanCivilWar'
 import { birdsTopic } from './data/birds'
@@ -38,12 +40,14 @@ import RiversPage from './pages/RiversPage'
 import { riversByMajorWorldCitiesTopic } from './data/riversByMajorWorldCities'
 import { romanEmperorsTopic } from './data/romanEmperors'
 import { saturnVAndOtherRocketsTopic } from './data/saturnVAndOtherRockets'
+import { treesAndPlantsTopic } from './data/treesAndPlants'
 import ShakespeareTriviaPage from './pages/ShakespeareTriviaPage'
 import USHistoryPage from './pages/USHistoryPage'
 import USPresidentsPage from './pages/USPresidentsPage'
 import USStatesGamePage from './pages/USStatesGamePage'
 import TwentiethCenturyLiteraturePage from './pages/TwentiethCenturyLiteraturePage'
 import { victorHugoBooksTopic } from './data/victorHugoBooks'
+import { weatherAndClimateTopic } from './data/weatherAndClimate'
 import { worldBridgesTopic } from './data/worldBridges'
 import { worldIslandsTopic } from './data/worldIslands'
 import {
@@ -135,6 +139,7 @@ function App() {
           <Route path="/greek-mythology" element={<JeopardyTriviaPage topic={greekMythologyTopic} />} />
           <Route path="/human-anatomy" element={<JeopardyTriviaPage topic={humanAnatomyTopic} />} />
           <Route path="/inventions-and-inventors" element={<JeopardyTriviaPage topic={inventionsAndInventorsTopic} />} />
+          <Route path="/japanese-history" element={<JeopardyTriviaPage topic={japaneseHistoryTopic} />} />
           <Route path="/lakes-of-the-world" element={<JeopardyTriviaPage topic={lakesOfTheWorldTopic} />} />
           <Route path="/mountain-peaks" element={<JeopardyTriviaPage topic={mountainPeaksTopic} />} />
           <Route path="/mathematics" element={<JeopardyTriviaPage topic={mathematicsTopic} />} />
@@ -144,6 +149,7 @@ function App() {
           <Route path="/moons-of-planets" element={<JeopardyTriviaPage topic={moonsOfPlanetsTopic} />} />
           <Route path="/mythology" element={<JeopardyTriviaPage topic={mythologyTopic} />} />
           <Route path="/music" element={<JeopardyTriviaPage topic={musicTopic} />} />
+          <Route path="/oceans-and-marine-life" element={<JeopardyTriviaPage topic={oceansAndMarineLifeTopic} />} />
           <Route path="/opera-trivia" element={<OperaTriviaPage />} />
           <Route path="/polish-history" element={<JeopardyTriviaPage topic={polishHistoryTopic} />} />
           <Route path="/pulitzer-prize-trivia" element={<JeopardyTriviaPage topic={pulitzerPrizeTriviaTopic} />} />
@@ -155,12 +161,14 @@ function App() {
           <Route path="/science-grab-bag" element={<JeopardyTriviaPage topic={scienceGrabBagTopic} />} />
           <Route path="/shakespeare-trivia" element={<ShakespeareTriviaPage />} />
           <Route path="/sports-trivia" element={<JeopardyTriviaPage topic={sportsTriviaTopic} />} />
+          <Route path="/trees-and-plants" element={<JeopardyTriviaPage topic={treesAndPlantsTopic} />} />
           <Route path="/us-history" element={<USHistoryPage />} />
           <Route path="/us-national-parks" element={<JeopardyTriviaPage topic={usNationalParksTopic} />} />
           <Route path="/us-presidents" element={<USPresidentsPage />} />
           <Route path="/us-states-game" element={<USStatesGamePage />} />
           <Route path="/victor-hugo-books" element={<JeopardyTriviaPage topic={victorHugoBooksTopic} />} />
           <Route path="/volcanoes" element={<JeopardyTriviaPage topic={volcanoesTopic} />} />
+          <Route path="/weather-and-climate" element={<JeopardyTriviaPage topic={weatherAndClimateTopic} />} />
           <Route path="/word-origins" element={<JeopardyTriviaPage topic={wordOriginsTopic} />} />
           <Route path="/world-wars" element={<JeopardyTriviaPage topic={worldWarsTopic} />} />
           <Route path="/world-bridges" element={<JeopardyTriviaPage topic={worldBridgesTopic} />} />
