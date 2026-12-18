@@ -1315,7 +1315,7 @@ export const pulitzerPrizeTriviaTopic: JeopardyTopic = {
           answer: "Public Service, awarded to a news organization.",
         },
         {
-          prompt: "Which major prize category covers editorial cartooning, commentary, and criticism?",
+          prompt: "Which broad Pulitzer Prize division includes reporting, commentary, and criticism?",
           answer: "Journalism.",
         },
       ],
@@ -1353,7 +1353,7 @@ export const pulitzerPrizeTriviaTopic: JeopardyTopic = {
           answer: "Gone with the Wind.",
         },
         {
-          prompt: "Which John Steinbeck novel won the 1940 Pulitzer Prize for Fiction?",
+          prompt: "Which John Steinbeck novel won the 1940 Pulitzer Prize for the Novel?",
           answer: "The Grapes of Wrath.",
         },
         {
@@ -1392,6 +1392,31 @@ export const pulitzerPrizeTriviaTopic: JeopardyTopic = {
         {
           prompt: "Which James M. McPherson Civil War book won the 1989 Pulitzer Prize for History?",
           answer: "Battle Cry of Freedom.",
+        },
+      ],
+    },
+    {
+      name: "More Fiction Winners",
+      cards: [
+        {
+          prompt: "Which Alice Walker novel won the 1983 Pulitzer Prize for Fiction?",
+          answer: "The Color Purple.",
+        },
+        {
+          prompt: "Which Toni Morrison novel won the 1988 Pulitzer Prize for Fiction?",
+          answer: "Beloved.",
+        },
+        {
+          prompt: "Which Jhumpa Lahiri short-story collection won the 2000 Pulitzer Prize for Fiction?",
+          answer: "Interpreter of Maladies.",
+        },
+        {
+          prompt: "Which Cormac McCarthy novel won the 2007 Pulitzer Prize for Fiction?",
+          answer: "The Road.",
+        },
+        {
+          prompt: "Which Donna Tartt novel won the 2014 Pulitzer Prize for Fiction?",
+          answer: "The Goldfinch.",
         },
       ],
     },

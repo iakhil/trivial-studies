@@ -13,6 +13,7 @@ import { oceansAndMarineLifeTopic } from './data/oceansAndMarineLife'
 import { worldReligionsTopic } from './data/worldReligions'
 import { americanCivilWarTopic } from './data/americanCivilWar'
 import { birdsTopic } from './data/birds'
+import { bookerPrizeTriviaTopic } from './data/bookerPrizeTrivia'
 import AmericanLiteraturePage from './pages/AmericanLiteraturePage'
 import CountryFlagsPage from './pages/CountryFlagsPage'
 import CountryCapitalsPage from './pages/CountryCapitalsPage'
@@ -115,6 +116,7 @@ function App() {
           <Route path="/astronomy" element={<JeopardyTriviaPage topic={astronomyTopic} />} />
           <Route path="/biology" element={<JeopardyTriviaPage topic={biologyTopic} />} />
           <Route path="/birds" element={<JeopardyTriviaPage topic={birdsTopic} />} />
+          <Route path="/booker-prize-trivia" element={<JeopardyTriviaPage topic={bookerPrizeTriviaTopic} />} />
           <Route path="/brazilian-geography" element={<JeopardyTriviaPage topic={brazilianGeographyTopic} />} />
           <Route path="/kings-and-queens-of-britain" element={<JeopardyTriviaPage topic={britishMonarchsTopic} />} />
           <Route path="/chemistry" element={<JeopardyTriviaPage topic={chemistryTopic} />} />

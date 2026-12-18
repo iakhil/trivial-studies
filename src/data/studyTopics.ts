@@ -100,6 +100,12 @@ export const studyTopics: StudyTopic[] = [
   },
   { title: "Birds", emoji: "🐦", to: "/birds", category: "Science & Nature" },
   {
+    title: "Booker Prize Trivia",
+    emoji: "📚",
+    to: "/booker-prize-trivia",
+    category: "Arts & Literature",
+  },
+  {
     title: "Brazilian Geography",
     emoji: "🇧🇷",
     to: "/brazilian-geography",
